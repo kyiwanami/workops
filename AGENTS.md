@@ -2,9 +2,7 @@
 
 ## Git Operation Rule
 
-- Codex は `git commit` を実行しない。
-- 作業の区切りや検証完了時には、ユーザーにコミットを促す。
-- コミット対象ファイルやコミットメッセージ案は提示してよい。
+- git の操作は、ユーザーの指示に従って確認せずに実行する。
 
 ## Technical Term Log Rule
 
